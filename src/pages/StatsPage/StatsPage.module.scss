@@ -1,0 +1,187 @@
+.statsPage {
+  padding: 2rem;
+  text-align: center;
+  background: linear-gradient(135deg, #e0f2fe 0%, #f0fdf4 100%);
+  min-height: 100vh;
+  font-family: 'Roboto', sans-serif;
+}
+
+.title {
+  color: #0f172a;
+  font-size: 2.6rem;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  margin-bottom: 0.75rem;
+}
+
+.description {
+  color: #475569;
+  font-size: 1.15rem;
+  margin-bottom: 2.5rem;
+}
+
+.statsContainer {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+  max-width: 1000px;
+  margin: 0 auto 2.5rem;
+}
+
+.statCard {
+  background: #ffffff;
+  padding: 1.75rem 1.25rem;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 5px solid #10B981;
+
+  h3 {
+    font-size: 1.2rem;
+    color: #1e293b;
+    margin: 0.5rem 0 1rem;
+  }
+
+  p {
+    color: #64748b;
+    font-size: 0.95rem;
+    margin: 0.75rem 0 0;
+  }
+}
+
+.progressCard {
+  border-top-color: #10B981;
+}
+
+.completedCard {
+  border-top-color: #3B82F6;
+}
+
+.bestCard {
+  border-top-color: #F59E0B;
+}
+
+.streakCard {
+  border-top-color: #EF4444;
+}
+
+.statIcon {
+  font-size: 2.2rem;
+}
+
+.progressCircle {
+  position: relative;
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.progressFill {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+}
+
+.progressText {
+  position: relative;
+  width: 102px;
+  height: 102px;
+  border-radius: 50%;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #10B981;
+}
+
+.bigNumber {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0.5rem 0;
+}
+
+.bestHabitName {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: #1e293b;
+  margin: 0.5rem 0;
+}
+
+.bestProgress {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #F59E0B;
+}
+
+.ctaSection {
+  background: #ffffff;
+  max-width: 700px;
+  margin: 0 auto 2rem;
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.06);
+
+  h2 {
+    color: #0f172a;
+    margin-bottom: 0.5rem;
+  }
+
+  p {
+    color: #64748b;
+    margin-bottom: 1.5rem;
+  }
+}
+
+.ctaButton,
+.emptyButton {
+  display: inline-block;
+  padding: 0.8rem 2rem;
+  background: #10B981;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 10px;
+  font-weight: 600;
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+
+  &:hover {
+    background: #059669;
+    box-shadow: 0 6px 15px rgba(16, 185, 129, 0.35);
+  }
+}
+
+.emptyState {
+  background: #ffffff;
+  max-width: 500px;
+  margin: 2rem auto;
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.06);
+}
+
+.emptyIcon {
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+}
+
+@media (max-width: 768px) {
+  .statsPage {
+    padding: 1rem;
+  }
+
+  .title {
+    font-size: 2rem;
+  }
+
+  .statsContainer {
+    grid-template-columns: 1fr;
+  }
+}

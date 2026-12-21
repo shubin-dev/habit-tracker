@@ -1,0 +1,143 @@
+.habitContainer {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  max-width: 900px;
+  margin: 0 auto 2rem;
+}
+
+.habitCard {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+
+  &:hover {
+    background: #edf2f7;
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+  }
+}
+
+.habitName {
+  display: block;
+  color: #2d3748;
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.habitProgress {
+  display: block;
+  color: #718096;
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+}
+
+.buttonGroup {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.6rem;
+  margin-top: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.deleteButton {
+  background: #f43f5e;
+  padding: 0.4rem 0.8rem;
+  font-size: 0.85rem;
+
+  &:hover {
+    background: #e11d48;
+  }
+}
+
+.habitButton {
+  background: #8b5cf6;
+  padding: 0.65rem 1.3rem;
+  font-size: 1rem;
+
+  &:hover {
+    background: #7c3aed;
+  }
+}
+
+@media (max-width: 1024px) {
+  .habitContainer {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .habitCard {
+    padding: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .habitCard {
+    padding: 0.75rem;
+  }
+
+  .habitName {
+    font-size: 1rem;
+  }
+
+  .habitProgress {
+    font-size: 0.8rem;
+  }
+  .editContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  margin-bottom: 0.75rem;
+}
+
+.editInput {
+  padding: 0.5rem 0.75rem;
+  border: 2px solid var(--primary-color);
+  border-radius: 6px;
+  font-size: 1rem;
+  font-family: 'Roboto', sans-serif;
+  outline: none;
+  background: #ffffff;
+}
+
+.editActions {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.saveEditButton {
+  padding: 0.35rem 0.8rem;
+  background: #10b981;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  cursor: pointer;
+
+  &:hover {
+    background: #059669;
+  }
+}
+
+.cancelEditButton {
+  padding: 0.35rem 0.8rem;
+  background: #94a3b8;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  cursor: pointer;
+
+  &:hover {
+    background: #64748b;
+  }
+}
+}
+
